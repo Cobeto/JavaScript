@@ -1,0 +1,9 @@
+{
+  "name": "javascript-exercises",
+  "version": "1.0.0",
+  "scripts": {
+    "basic": "node Basic/09-conditionals-exercises.js",
+    "run": "node Basic/09-conditionals-exercises.js",
+    "start": "node Basic/09-conditionals-exercises.js"
+  }
+}
