@@ -28,6 +28,10 @@ console.log(libros);
 let meses = new Map([[1, "enero"], [2, "febrero"], [3, "marzo"], [4, "abril"], [5, "mayo"], [6, "junio"], [7, "julio"], [8, "agosto"], [9, "septiembre"], [10, "octubre"], [11, "noviembre"], [12, "diciembre"]]);
 console.log(meses);
 
+//Elimina el mes de mayo
+
+//meses.delete(5);
+
 // 8. Comprueba si el mes número 5 existe en el map e imprime su valor
 if (meses.has(5)) {
     console.log("El mes número 5 existe y es:", meses.get(5));
@@ -37,7 +41,11 @@ if (meses.has(5)) {
 
 
 // 9. Añade al mapa una clave con un array que almacene los meses de verano
-// meses.set(13, ["junio", "julio", "agosto"]);
-// console.log(meses);
+meses.set(13, ["junio", "julio", "agosto"]);
+console.log(meses);
 
 // 10. Crea un Array, transfórmalo a un Set y almacénalo en un Map
+let array = [1, 2, 3, 4, 5];
+let set = new Set(array);
+let map = new Map([[1, 2], [3, 4], [5, 6]]);
+console.log(array, set, map);
